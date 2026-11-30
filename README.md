@@ -2,9 +2,9 @@
 
 🚀 Python Developer | Django & FastAPI Developer | Data Engineer | Cloud & ETL Enthusiast  
 
-Software Engineer with 2+ years of experience building scalable backend systems and GenAI-powered applications. I specialize in Python, FastAPI, SQL, AWS, and automation—creating reliable APIs, data pipelines, and AI features.
+Software Engineer with 3+ years of experience building scalable backend systems and GenAI-powered applications. I specialize in Python, FastAPI, SQL, AWS, and automation—creating reliable APIs, data pipelines, and AI features.
 
-At AIQWIP, I work on backend architecture and GenAI integrations using FastAPI, OpenAI, and MCP tools to build intelligent, production-ready workflows. Previously, I developed ML-driven dashboards, LLM workflows, and Celery/Redis pipelines at Polynomial AI, and built AWS-based ETL pipelines and REST APIs at Zecdata.
+Currently working at **EY (Ernst & Young)** as a Senior Project Consultant, focusing on RPA and automation solutions for telecom number porting workflows, including port-in and port-out processes. Previously, at AIQWIP, I worked on backend architecture and GenAI integrations using FastAPI, OpenAI, and MCP tools to build intelligent workflows. At Polynomial AI, I developed ML-driven dashboards, LLM workflows, and Celery/Redis pipelines, while at Zecdata, I built AWS-based ETL pipelines and REST APIs.
 
 I enjoy turning ideas into working systems—combining backend engineering, data engineering, and GenAI to solve real-world problems efficiently.
 
@@ -20,7 +20,8 @@ I enjoy turning ideas into working systems—combining backend engineering, data
 **Frameworks & Tools:**  
 - Django, FastAPI, Langchain
 - REST API  
-- Docker, Git  
+- Docker, Git
+- RPA
 
 **Databases:**  
 - PostgreSQL, MongoDB  
@@ -28,7 +29,8 @@ I enjoy turning ideas into working systems—combining backend engineering, data
 **Cloud & DevOps:**  
 - AWS (Lambda, S3, ECS, ECR, SNS, Terraform)  
 - ETL Pipelines  
-- Data Warehousing  
+- Data Warehousing
+- Kubernates 
 
 ---
 
@@ -79,6 +81,9 @@ A RESTful CRUD application for managing items using Django.
 ---
 
 ## 💼 Experience
+**Project Consultant – EY(July 2025 - current)**  
+- Working on building Automation for Port In and Port Out Process.
+- Designing scalable RPA workflows for the country wise number porting.
 
 **Software Engineer – AIQWIP(Sept 2025 - current)**  
 - Working on backend architecture and GenAI integrations using **FastAPI, OpenAI, and MCP tools**  
